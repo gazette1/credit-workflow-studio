@@ -2,6 +2,8 @@
 
 **Headline:** Commercial credit workflows with evidence behind every decision.
 
+Russell Harris | [russh.work](https://russh.work)
+
 Links marked PLACEHOLDER do not exist yet.
 
 - GitHub: https://github.com/gazette1/credit-workflow-studio

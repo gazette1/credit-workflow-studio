@@ -2,6 +2,8 @@
 
 Three interactive commercial credit demos with evidence behind every result. One Python repository, one Streamlit app, synthetic data throughout.
 
+Built by Russell Harris, commercial real estate credit analyst. Portfolio and contact: [russh.work](https://russh.work)
+
 | Demo | Question | Deep link |
 | --- | --- | --- |
 | Liquidity | Can the guarantor actually access the reported funds? | `?demo=liquidity` |
